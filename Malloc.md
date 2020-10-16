@@ -6,8 +6,7 @@ Para esto, se harán dos pruebas, la primera de ellas sin paralelizar y la segun
 
 ## Conversión a Escala de Grises.
 
-`#include <stdio.h>
-#include <stdlib.h>`
+![Librerias](https://github.com/Dani1900/Homee/blob/main/1.PNG?raw=true)
 
 Lo primero que hay que hacer es colocar las librerías estándar del lenguaje C, esto podría parecer algo irrelevante pero es importante para el funcionamiento como tal del programa.
 
