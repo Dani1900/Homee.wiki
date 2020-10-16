@@ -115,6 +115,12 @@ Y finalmente, únicamente cerramos los archivos con los que hemos estado trabaja
 
 ![9](https://github.com/Dani1900/Homee/blob/main/Malloc9.PNG?raw=true)
 
+Una vez explicado cada parte del programa, continuamos a mostrar la imagen resultante ya con la implementación de la función de Malloc() así como la obtenciones de los valores exactos del ancho y alto de la imagen original.
+
+![EscalaDeGrises2](https://raw.githubusercontent.com/Dani1900/Homee/main/img3_dd.bmp)
+
+Como podemos observar, el resultado final es el esperado ya que se logro hacer correctamente el procesamiento de imágenes en escala de grises y las diferencias entre un resultado y otro son mínimos la diferencia radica en el tiempo de procesamiento que le tomo a un proceso y a otro siendo este ultimo, con la implementación del Malloc siendo más favorable.
+
 
 
 
