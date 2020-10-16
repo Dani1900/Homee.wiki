@@ -66,3 +66,5 @@ Después, al igual que en el caso anterior, lo que sigue es trabajar con lo que 
 
 Una vez que este lista la cabecera lo siguiente es obtener lo que son los valores tanto del ancho como del alto de la imagen, como se puede ver en la siguiente imagen podemos observar que la forma en la que se obtienen dichos valores es por medio de...
 
+![2](https://github.com/Dani1900/Homee/blob/main/Malloc5.PNG?raw=true)
+
