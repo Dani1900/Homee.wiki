@@ -54,29 +54,15 @@ Como primer paso, al igual que el caso anterior se necesitara de las librerías 
 
 ![Librerias](https://github.com/Dani1900/Homee/blob/main/1.PNG?raw=true)
 
-` FILE *image, *outputImage, *lecturas;
-    image = fopen("sample.bmp","rb");          //Imagen original a transformar
-    outputImage = fopen("img2_dd.bmp","wb");    //Imagen transformada`
+![2](https://github.com/Dani1900/Homee/blob/main/Malloc2.PNG?raw=true)
 
 Una vez hecho esto, se debe declarar las variables con las que se estará trabajando en todo el proceso, la diferencia esta vez es que se estará trabajando ya en especifico con lo que es el alto y el ancho de la imagen a procesar.
 
-`long ancho;
-    long alto;
-    unsigned char r, g, b;               //Pixel
-    unsigned char* ptr;`
+![2](https://github.com/Dani1900/Homee/blob/main/Malloc3.PNG?raw=true)
 
 Después, al igual que en el caso anterior, lo que sigue es trabajar con lo que es la cabecera de la nueva imagen a desarrollar pero con la diferencia de que esta vez la forma en como la asigna es diferente ya que ....
 
-`unsigned char xx[54];
-    int cuenta = 0;
-    for(int i=0; i<54; i++) {
-      xx[i] = fgetc(image);
-      fputc(xx[i], outputImage);   //Copia cabecera a nueva imagen
-    }`
+![2](https://github.com/Dani1900/Homee/blob/main/Malloc4.PNG?raw=true)
 
 Una vez que este lista la cabecera lo siguiente es obtener lo que son los valores tanto del ancho como del alto de la imagen, como se puede ver en la siguiente imagen podemos observar que la forma en la que se obtienen dichos valores es por medio de...
 
-`ancho = (long)xx[20]*65536+(long)xx[19]*256+(long)xx[18];
-    alto = (long)xx[24]*65536+(long)xx[23]*256+(long)xx[22];
-    printf("largo img %li\n",alto);
-    printf("ancho img %li\n",ancho);`
