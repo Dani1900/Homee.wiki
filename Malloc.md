@@ -68,3 +68,34 @@ Una vez que este lista la cabecera lo siguiente es obtener lo que son los valore
 
 ![2](https://github.com/Dani1900/Homee/blob/main/Malloc5.PNG?raw=true)
 
+En el siguiente paso es donde aplicaremos el uso de la función Malloc, que como bien se han dado cuenta en los títulos es a través de esta función que llegaremos a comparar ambos programas y ver las diferencias que llega haber al implementar o no dicha función. Por lo tanto, es necesario dejar bien en claro todo lo relacionado a esta función.
+
+Como es bien sabido, al trabajar en lenguaje _**C**_ es posible cambiar el tamaño de una matriz pero hay ocasiones o situaciones en las que no llega a ser necesario utilizar todos los elementos de una matriz por lo que aquellos índices restantes solo están desperdiciando memoria en la matriz. O caso contrario, va haber ocasiones en los que todos los espacios de la matriz ya estén ocupados pero todavía sea necesario agregar algunos índices más. A toda esta situación se le conoce como **asignación de memoria dinámica en C** y se puede definir como un procedimiento en el que el tamaño de una matriz va cambiando durante el tiempo de ejecución.
+
+Una de las funciones que son de ayuda en la asignación de memoria dinámica es la función de Malloc(). Este método se utiliza para asignar dinámicamente un único bloque grande de memoria con el tamaño especificado. Lo que hace es que devuelve un puntero de tipo void que se puede convertir en un puntero de cualquier forma y la sintaxis es la siguiente.
+
+``` C
+    ptr = (tipo de conversión *) malloc (tamaño de byte)
+```
+
+Antes de presentar como seria esta línea de código ya respecto al programa en el que se esta trabajando, pondremos un ejemplo para que quede más claro como es que funciona este método de Malloc().
+
+Ejemplo:
+
+**ptr = (int *) malloc (100 * tamaño de (int));**
+
+Para este ejemplo vamos a asumir que el tamaño de int es 4 bytes, por lo tanto, esta declaración asignará 400 bytes de memoria. Y el puntero ptr contiene la dirección del primer byte en la memoria asignada.
+
+Ahora bien, una vez mostrado este ejemplo vamos a como seria implementar dicho método para el programa en el que se ha estado trabajando.
+
+``` C
+    ptr = (unsigned char*)malloc(alto*ancho*3* sizeof(unsigned char));
+```
+Como recordaran, en esta ocasión calculamos previamente las medidas de **alto y ancho** de la imagen por lo que será de ese tamaño con el que se estará trabajando además de que se multiplica X3 ya que esta "dividido" en _b,g,r_.
+
+ 
+
+
+
+   
+
