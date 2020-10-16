@@ -93,7 +93,28 @@ Ahora bien, una vez mostrado este ejemplo vamos a como seria implementar dicho m
 ```
 Como recordaran, en esta ocasión calculamos previamente las medidas de **alto y ancho** de la imagen por lo que será de ese tamaño con el que se estará trabajando además de que se multiplica X3 ya que esta "dividido" en _b,g,r_.
 
- 
+Después de esto al igual que en el caso sin la función de Malloc(), lo que sigue es asignar las variables _**r,g,b**_ lo que es la imagen para que después dicho valores puedan ser modificados.
+
+![6](https://github.com/Dani1900/Homee/blob/main/Malloc6.PNG?raw=true)
+
+Modificamos nuevamente los valores de las variables para poder generar la imagen en escala de grises
+
+``` C
+    unsigned char pixel = 0.21*r+0.72*g+0.07*b;
+```
+
+Una vez hecho esto, es realizar como tal ya las conversión de la imagen a escala de grises, esto por medio de la variable **pixel** donde ya estan almacenado los valores modificados y por medio del puntero donde se realizo el Malloc.
+
+![7](https://github.com/Dani1900/Homee/blob/main/Malloc7.PNG?raw=true)
+
+Ahora bien, a pesar de que ya se realizo el procesamiento de imagen todavía no lo hemos asignado al documento de salida, por lo que, como ultimo paso es precisamente eso, asignar la imagen de escala de grises al archivo de salida además de que también se la un "orden" por así decirlo al archivo para que resulte como esperamos.
+
+![8](https://github.com/Dani1900/Homee/blob/main/Malloc8.PNG?raw=true)
+
+Y finalmente, únicamente cerramos los archivos con los que hemos estado trabajando.
+
+![9](https://github.com/Dani1900/Homee/blob/main/Malloc9.PNG?raw=true)
+
 
 
 
