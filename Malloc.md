@@ -44,6 +44,8 @@ A continuación podemos ver la comparación de imágenes entre la original y el 
 
 ![Original](https://raw.githubusercontent.com/Dani1900/Homee/main/sample.bmp)
 
+![EscalaDeGrises](https://raw.githubusercontent.com/Dani1900/Homee/main/img2_dd.bmp)
+
 ## Conversión a Escala de Grises implementando Malloc.
 
 Ahora bien, si es cierto que la conversión de imagen a escala de grises resultó satisfactoria también es cierto que este proceso puede mejorarse todavía más por medio de  otras "herramientas" si así se le pueden denominar y todo esto se hará con el fin de ver una comparación entre un proceso y otro.
