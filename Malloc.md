@@ -42,7 +42,7 @@ Finalmente, recordar cerrar los archivas que previamente habíamos abierto para 
 
 A continuación podemos ver la comparación de imágenes entre la original y el resultado del proceso de conversión a escala de grises.
 
-![Imagen Original]()
+![Original](https://raw.githubusercontent.com/Dani1900/Homee/main/sample.bmp)
 
 ## Conversión a Escala de Grises implementando Malloc.
 
