@@ -52,8 +52,7 @@ Ahora bien, si es cierto que la conversión de imagen a escala de grises result�
 
 Como primer paso, al igual que el caso anterior se necesitara de las librerías estándar de C y el abrir los archivos sobre los que se estarán trabajando.
 
-`#include <stdio.h>
-#include <stdlib.h>` 
+![Librerias](https://github.com/Dani1900/Homee/blob/main/1.PNG?raw=true)
 
 ` FILE *image, *outputImage, *lecturas;
     image = fopen("sample.bmp","rb");          //Imagen original a transformar
