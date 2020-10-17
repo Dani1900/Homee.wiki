@@ -46,5 +46,32 @@ Como primer paso hay que incluir las librerías estándar de C así como definir
 
 Después se tendrá que declarar las matrices y variables con las que se trabajara en el programa así como el archivo final donde se guardaran los resultados de la multiplicación. 
 
+![Jam1](https://github.com/Dani1900/Homee/blob/main/Jam1.PNG?raw=true)
+
+Una vez que tengamos listo cada una de las variables así como las matrices lo siguiente es trabajar ya como tal con todo el procesamiento y al igual que con el algoritmo anterior lo siguiente es llenar la matriz que se multiplicara con valores de l0 al 99.
+
+![Unrolled3](https://github.com/Dani1900/Homee/blob/main/Unrolled3.PNG?raw=true)
+
+Ahora bien, el siguiente paso es donde esta esa diferencia entre un algoritmo y otro ya que como podremos ver en la siguiente imagen, el orden que llegan a tener los for anidados provoca que haga un proceso totalmente diferente al momento de hacer la multiplicación de la matriz y asignar los valores la matriz C y esto lo comprobaremos en los resultados obtenidos.
+
+![Jam2](https://github.com/Dani1900/Homee/blob/main/Jam2.PNG?raw=true)
+
+Nuevamente al igual que en el caso anterior estableceremos el **#pragma omp parallel** que tiene como objetivo ejecutar en cada hilo de forma paralela todo lo que este dentro de el y al mismo tiempo, dentro del **#pragma omo parallel** tenemos un **omp for** que lo que hará es que por medio de los ciclos for declarados almacenara los valores de la matriz C en el archivo txt que se declaro en un principio.
+
+![Unrolled5](https://github.com/Dani1900/Homee/blob/main/Unrolled5.PNG?raw=true)
+
+Finalmente, se tomara el segundo tiempo y se realizara la operación correspondiente para obtener el tiempo que le tomó al procesador realizar la multiplicación de dos matrices para después cerrar el documento y verificar los resultados que se obtuvieron. Dado que el procesamiento al momento de realizar la multiplicación llega a ser diferente en teoría se obtendrían valores diferentes.
+
+![Unrolled6](https://github.com/Dani1900/Homee/blob/main/Unrolled6.PNG?raw=true)
+
+Matriz Resultante:
+
+![Jam3](https://github.com/Dani1900/Homee/blob/main/Jam3.PNG?raw=true)
+
+Como podemos observar en la imagen anterior, los valores que se generaron por la multiplicación de matrices es el mismo nuevamente y a pesar de que obtenemos un valor diferente en comparación al algoritmo anterior sentido al cambio que realizamos, de igual forma podemos ver que le tomo 0.013 segundos al procesador hacer dicha multiplicación utilizando el algoritmo de **Unrolled and Jam** siendo este ultimo más efecto para el procesamiento de la multiplicación de matrices.
+
+
+
+
 
 
