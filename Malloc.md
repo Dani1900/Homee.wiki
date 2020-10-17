@@ -14,7 +14,7 @@ Lo primero que hay que hacer es colocar las librerías estándar del lenguaje C,
 
 En la imagen previa se puede apreciar las líneas de código con las que "abriremos" el archivo de la imagen con la que se estará trabajando así como el nombre que recibirá el archivo con la imagen ya en escala de grises. De igual forma se puede apreciar que declaramos las variables _**r,g,b**_ las cuales se estarán utilizando durante el código para hacer la conversión a escala de grises.
 
-Una vez listo esto, lo siguiente es establecer o copiar lo que es la cabecera a lo que va a ser la nueva imagen, importante esta parte en el código ya que con esto...
+Una vez listo esto, lo siguiente es establecer o copiar lo que es la cabecera a lo que va a ser la nueva imagen, importante esta parte en el código ya que es el principio por así decirlo de la imagen y dado que tenemos que leer cada uno de los pixeles y ya que en el caso de las imágenes BMP tiene 54 líneas.
 
 ![2](https://github.com/Dani1900/Homee/blob/main/ImageGrises3.PNG?raw=true)
 
@@ -60,11 +60,11 @@ Una vez hecho esto, se debe declarar las variables con las que se estará trabaj
 
 ![2](https://github.com/Dani1900/Homee/blob/main/Malloc3.PNG?raw=true)
 
-Después, al igual que en el caso anterior, lo que sigue es trabajar con lo que es la cabecera de la nueva imagen a desarrollar pero con la diferencia de que esta vez la forma en como la asigna es diferente ya que ....
+Después, al igual que en el caso anterior, lo que sigue es trabajar con lo que es la cabecera de la nueva imagen a desarrollar pero con la diferencia de que esta vez la forma en como la asigna es diferente ya que la forma en la que se esta haciendo es por medio de un arreglo que en este caso nuevamente va a ser del tamaño de las 54 líneas de la cabecera.
 
 ![2](https://github.com/Dani1900/Homee/blob/main/Malloc4.PNG?raw=true)
 
-Una vez que este lista la cabecera lo siguiente es obtener lo que son los valores tanto del ancho como del alto de la imagen, como se puede ver en la siguiente imagen podemos observar que la forma en la que se obtienen dichos valores es por medio de...
+Una vez que este lista la cabecera lo siguiente es obtener lo que son los valores tanto del ancho como del alto de la imagen, como se puede ver en la siguiente imagen podemos observar que la forma en la que se obtienen dichos valores es por medio de ciertas líneas en especifico del encabezado, en el caso del ancho serán las líneas 18,19,20 y 21; mientras que en el caso de la altura serán las líneas 22,23,24 y 25.
 
 ![2](https://github.com/Dani1900/Homee/blob/main/Malloc5.PNG?raw=true)
 
