@@ -2,6 +2,8 @@ Como ya se ha mencionado con anterioridad, el paralelizar algún programa por me
 
 # Unrolled
 
+Antes de adentrarnos al programa en el que se trabajó esta ocasión, recordar que que los datos de computo son almacenados en la memoria cache y de ahí se almacenan en alguna memoria, si así es requerido. Por lo tanto, se debe hacer un uso eficiente del acceso a la memoria. En el caso de este algoritmo, la idea es reutilizar los datos presentes en la memoria cache, consiste en replicar el bucle más interno en un número determinado de veces.
+
 Una vez dada esta breve introducción respecto a lo que implica el algoritmo de Unrolled, procedemos a dar explicación al programa en el que se trabajó implementando dicho algoritmo.
 
 Mencionar nuevamente que lo que estamos haciendo en este programa es hacer una multiplicación de matrices por medio de hilos y se medirá al final el tiempo de ejecución del programa; por lo tanto como primer paso hay que incluir las librerías estándar de C así como definir el número de threads con los que se trabajara.
@@ -30,9 +32,19 @@ Por ultimo, se tomara el segundo tiempo y se realizara la operación correspondi
 
 Matriz Resultante:
 
+![Unrolled7](https://github.com/Dani1900/Homee/blob/main/Unrolled7.PNG?raw=true)
 
-
-
-
+Como podemos observar en la imagen anterior, los valores que se generaron por la multiplicación de matrices es el mismo y esto tiene sentido ya que la matriz va del 0 al 99, de igual forma podemos ver que le tomo 0.0280 segundos al procesador hacer dicha multiplicación utilizando el algoritmo de **Unrolled**.
 
 # Unrolled and Jammed
+
+En el caso de este algo algoritmo puede decirse que el concepto base es el mismo salvo la diferencia de que en esta ocasión lo que se hace es una fusión de bucles, provocando una pequeña diferencia en el programa y a pesar de que la diferencia en todo el programa es solo en una en cuanto al orden de ciertos ciclos for, se presentara nuevamente paso a paso el procedimiento del programa.
+
+Como primer paso hay que incluir las librerías estándar de C así como definir el número de threads con los que se trabajara.
+
+![Unrolled1](https://github.com/Dani1900/Homee/blob/main/Unrolled1.PNG?raw=true)
+
+Después se tendrá que declarar las matrices y variables con las que se trabajara en el programa así como el archivo final donde se guardaran los resultados de la multiplicación. 
+
+
+
