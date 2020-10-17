@@ -12,7 +12,7 @@ Mencionar nuevamente que lo que estamos haciendo en este programa es hacer una m
 
 Después se tendrá que declarar las matrices y variables con las que se trabajara en el programa así como el archivo final donde se guardaran los resultados de la multiplicación. Dado que la multiplicación de matrices son de las mismas dimensiones únicamente fue necesario declarar una para realizar la operación y otra (Matriz C) es donde se van a ir almacenando los valores.
 
-
+![Unrolled2](https://github.com/Dani1900/Homee/blob/main/Unrolled2.PNG?raw=true)
 
 Una vez que tengamos listo cada una de las variables así como las matrices lo siguiente es trabajar ya como tal con todo el procesamiento y lo primero que hay que hacer es llenar la matriz que utilizaremos para multiplicar entre si, se llenara con valores que van del 0 al 99.
 
