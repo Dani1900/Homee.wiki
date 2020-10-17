@@ -1,6 +1,6 @@
 Como ya se ha mencionado con anterioridad, el paralelizar algún programa por medio de la API de OpenMP nos trae grandes ventajas sobre todo en el tiempo que le toma al programa en realizar todo el procesamiento del programa y como se ha visto antes, el aplicar la paralelización básicamente sirve para cualquier tipo de programa, tales como el procesamiento de imágenes o simplemente para la solución de alguna ecuación diferencial. En esta ocasión vamos a utilizar la API de OpenMP para la operación de matrices utilizando diferentes algoritmos.
 
-#Unrolled
+# Unrolled
 
 Una vez dada esta breve introducción respecto a lo que implica el algoritmo de Unrolled, procedemos a dar explicación al programa en el que se trabajao implementando dicho algoritmo.
 
